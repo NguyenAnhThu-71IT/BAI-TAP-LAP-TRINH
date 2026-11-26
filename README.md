@@ -1,6 +1,5 @@
 # BAI-TAP-LAP-TRINH
 Repository luu tru bai tap lap trinh dau tien
-# BAI-TAP-LAP-TRINH
 
 ## 1. Mô tả bài toán
 Viết chương trình Python đơn giản để hiển thị lời chào trên màn hình. Đây là bài tập lập trình đầu tiên nhằm làm quen với ngôn ngữ Python và cách sử dụng GitHub để lưu trữ mã nguồn.
